@@ -13,6 +13,13 @@
 
 A draggable, resizable translucent overlay that reports its own pixel width × height — measure any UI element on screen against a spec. Uses Tkinter (ships with python.org / Homebrew python; the macOS system python3 may lack it — install python-tk if so).
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="ScreenRuler screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
