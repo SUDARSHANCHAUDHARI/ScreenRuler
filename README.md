@@ -13,6 +13,15 @@
 
 A draggable, resizable translucent overlay that reports its own pixel width × height — measure any UI element on screen against a spec. Uses Tkinter (ships with python.org / Homebrew python; the macOS system python3 may lack it — install python-tk if so).
 
+## Installation
+
+Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+
+```bash
+git clone https://github.com/SUDARSHANCHAUDHARI/ScreenRuler.git
+cd ScreenRuler
+```
+
 ## Usage
 
 ```bash
@@ -23,6 +32,10 @@ python3 screen_ruler.py --about
 ## Requirements
 
 - Python 3 (standard library only — no dependencies)
+
+## Tools catalog
+
+Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
