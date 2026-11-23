@@ -41,16 +41,18 @@ def main():
         label.config(text=f"{root.winfo_width()} × {root.winfo_height()} px")
     root.bind("<Configure>", update)
 
-    # drag to move
+    # drag to move: bound on the window so the body and the label both drag;
+    # screen coordinates keep the offset right whichever widget was clicked
     drag = {"x": 0, "y": 0}
-    def start(e): drag["x"], drag["y"] = e.x, e.y
+    def start(e): drag["x"], drag["y"] = e.x_root - root.winfo_x(), e.y_root - root.winfo_y()
     def move(e):
-        root.geometry(f"+{root.winfo_x()+e.x-drag['x']}+{root.winfo_y()+e.y-drag['y']}")
-    label.bind("<Button-1>", start)
-    label.bind("<B1-Motion>", move)
+        root.geometry(f"+{e.x_root-drag['x']}+{e.y_root-drag['y']}")
+    root.bind("<Button-1>", start)
+    root.bind("<B1-Motion>", move)
 
     root.bind("<Escape>", lambda e: root.destroy())
     root.bind("q", lambda e: root.destroy())
+    root.bind("Q", lambda e: root.destroy())
     update()
     root.mainloop()
 
