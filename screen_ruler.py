@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-screen_ruler.py — ScreenRuler (SudarshanTechLabs)   [UNVERIFIED — needs Tk]
+screen_ruler.py — ScreenRuler (SudarshanTechLabs)   [needs Tk]
 
 A draggable, resizable translucent overlay that reports its own pixel width × height —
 measure any UI element on screen against a spec. Uses Tkinter (ships with python.org /
@@ -15,7 +15,7 @@ Resize from the bottom-right grip; drag the body to move; press Esc/Q to quit.
 import sys
 
 ABOUT = ("\n  ScreenRuler v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-         "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+         "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
 
 
 def main():
